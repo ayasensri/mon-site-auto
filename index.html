@@ -84,6 +84,15 @@
             font-size: 0.9em;
             opacity: 0.8;
         }
+
+        .test-message {
+            background: #198754;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
     </style>
 </head>
 
@@ -98,6 +107,12 @@
         <div class="deploy-info">
             <h2>✅ Déploiement Réussi !</h2>
             <p>Chaque modification du code déclenche un nouveau déploiement</p>
+        </div>
+
+        <!-- Message pour tester le déploiement automatique -->
+        <div class="test-message">
+            <h2>Test du déploiement automatique réussi !</h2>
+            <p>Cette modification a été publiée automatiquement avec GitHub Actions.</p>
         </div>
 
         <div class="badge">GitHub Actions</div>
@@ -173,6 +188,5 @@
         document.head.appendChild(style);
     </script>
 
-<h2>Test du déploiement automatique réussi !</h2>
 </body>
 </html>
