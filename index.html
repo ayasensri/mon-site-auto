@@ -22,7 +22,7 @@
         }
 
         header {
-            background: rgba(12, 20, 40, 0.95);
+            background: rgba(12, 20, 40, 0.97);
             padding: 20px 8%;
             display: flex;
             justify-content: space-between;
@@ -39,10 +39,15 @@
             color: #60a5fa;
         }
 
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
         nav a {
             color: #cbd5e1;
             text-decoration: none;
-            margin-left: 25px;
             font-size: 14px;
             transition: 0.3s;
         }
@@ -179,6 +184,12 @@
             border-radius: 10px;
             color: #dbeafe;
             font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .tech:hover {
+            background: #2563eb;
+            transform: translateY(-4px);
         }
 
         .about-box {
@@ -203,7 +214,7 @@
 
         .workflow {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
             gap: 15px;
             margin-top: 30px;
         }
@@ -221,6 +232,24 @@
             margin-bottom: 8px;
         }
 
+        .news {
+            background: #0d1528;
+        }
+
+        .news-label {
+            display: inline-block;
+            color: #93c5fd;
+            background: #1e3a5f;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+
+        .news .card {
+            min-height: 260px;
+        }
+
         footer {
             text-align: center;
             padding: 30px;
@@ -230,21 +259,19 @@
             font-size: 14px;
         }
 
+        footer p {
+            margin: 5px;
+        }
+
         @media (max-width: 700px) {
             header {
                 flex-direction: column;
-                gap: 15px;
+                gap: 18px;
             }
 
             nav {
-                display: flex;
-                flex-wrap: wrap;
                 justify-content: center;
-                gap: 12px;
-            }
-
-            nav a {
-                margin: 0;
+                gap: 15px;
             }
 
             .hero {
@@ -262,12 +289,17 @@
             .section-title h2 {
                 font-size: 28px;
             }
+
+            .about-box {
+                padding: 25px;
+            }
         }
     </style>
 </head>
 
 <body>
 
+    <!-- MENU DE NAVIGATION -->
     <header>
         <div class="logo">TechSpace.</div>
 
@@ -275,12 +307,15 @@
             <a href="#accueil">Accueil</a>
             <a href="#domaines">Domaines</a>
             <a href="#technologies">Technologies</a>
+            <a href="#actualites">Actualités</a>
             <a href="#projet">Mon projet</a>
         </nav>
     </header>
 
+    <!-- ACCUEIL -->
     <section class="hero" id="accueil">
         <div class="hero-content">
+
             <span class="tag">Bienvenue dans l'univers numérique</span>
 
             <h1>
@@ -294,11 +329,16 @@
                 et développement logiciel.
             </p>
 
-            <a href="#domaines" class="btn">Découvrir les domaines →</a>
+            <a href="#domaines" class="btn">
+                Découvrir les domaines →
+            </a>
+
         </div>
     </section>
 
+    <!-- DOMAINES INFORMATIQUES -->
     <section id="domaines">
+
         <div class="section-title">
             <h2>Les domaines de l'informatique</h2>
             <p>Explorez les principales branches de la technologie.</p>
@@ -364,7 +404,9 @@
         </div>
     </section>
 
+    <!-- TECHNOLOGIES -->
     <section class="technologies" id="technologies">
+
         <div class="section-title">
             <h2>Technologies populaires</h2>
             <p>Quelques outils et langages utilisés dans le développement.</p>
@@ -382,10 +424,59 @@
             <div class="tech">GitHub</div>
             <div class="tech">Docker</div>
         </div>
+
     </section>
 
+    <!-- ACTUALITES TECHNOLOGIQUES -->
+    <section class="news" id="actualites">
+
+        <div class="section-title">
+            <h2>Actualités technologiques</h2>
+            <p>Découvrez les tendances qui façonnent le monde numérique.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">🧠</div>
+                <span class="news-label">Innovation</span>
+                <h3>Intelligence artificielle</h3>
+                <p>
+                    L'intelligence artificielle transforme la médecine,
+                    l'éducation et les entreprises grâce à l'automatisation
+                    et à l'analyse des données.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🛡️</div>
+                <span class="news-label">Sécurité</span>
+                <h3>Sécurité informatique</h3>
+                <p>
+                    La protection des données personnelles et des systèmes
+                    informatiques est devenue essentielle dans notre société.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">☁️</div>
+                <span class="news-label">Développement</span>
+                <h3>Cloud et DevOps</h3>
+                <p>
+                    Les technologies Cloud et DevOps facilitent le
+                    développement, le déploiement et la maintenance
+                    des applications.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PRESENTATION DU PROJET DEVOPS -->
     <section id="projet">
+
         <div class="about-box">
+
             <h2>Mon projet : Déploiement automatique</h2>
 
             <p>
@@ -399,6 +490,7 @@
             </p>
 
             <div class="workflow">
+
                 <div class="step">
                     <strong>01</strong>
                     Modifier le code
@@ -423,22 +515,38 @@
                     <strong>05</strong>
                     GitHub Pages
                 </div>
+
             </div>
+
+            <p style="margin-top: 25px;">
+                <strong style="color: #60a5fa;">
+                    Déploiement automatique activé !
+                </strong>
+            </p>
+
         </div>
+
     </section>
 
+    <!-- PIED DE PAGE -->
     <footer>
-        <p>© <span id="year"></span> TechSpace - Le monde de l'informatique</p>
-        <p>Réalisé avec HTML, CSS, JavaScript et GitHub Actions.</p>
+
+        <p>
+            © <span id="year"></span> TechSpace - Le monde de l'informatique
+        </p>
+
+        <p>
+            Réalisé avec HTML, CSS, JavaScript et GitHub Actions.
+        </p>
+
     </footer>
 
+    <!-- JAVASCRIPT -->
     <script>
+        // Afficher automatiquement l'année actuelle
         document.getElementById("year").textContent =
             new Date().getFullYear();
     </script>
-   <h1>
-    Explorez le monde de
-    <span>l'informatique.</span>
-</h1>
+
 </body>
 </html>
